@@ -47,11 +47,15 @@ Système d'engagement communautaire calqué sur les standards du web :
 ```text
 mon-bot-discord/
 ├── commands/           # Un fichier .js par commande (Slash Commands)
-│   ├── kick.js
 │   ├── ban.js
-│   ├── mute.js
 │   ├── blackjack.js
+│   ├── kick.js
+│   ├── lock.js
+│   ├── unlock.js
 │   └── setup-ticket.js
+│   └── mute.js
+│   └── unmute.js
+│   └── rank.js
 ├── models/             # Schémas de données pour MongoDB
 │   └── User.js         # Modèle pour les niveaux et l'XP
 ├── index.js            # Point d'entrée, gestionnaires d'événements et logique globale
